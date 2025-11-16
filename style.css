@@ -1,0 +1,160 @@
+
+/* Body styling */
+body {
+    font-family:  sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color:aliceblue;
+    width: 100%;
+}
+
+/* Popup overlay */
+#information{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color:rgb(206, 205, 215);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Popup box */
+#information form {
+    background-color: rgb(231, 229, 239);
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 0 10px #000;
+}
+
+/* Input fields */
+input[type="text"], input[type="email"] {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+/* Submit button styled as label */
+.submit-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #78b0d6;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hide popup when checkbox is checked */
+#toggle:checked ~ #information {
+    display: none;
+}
+#main {
+    margin-top: 50px;
+    background-color:aliceblue;
+}
+.services-container {
+    display: grid;  
+    background-color:rgb(187, 215, 240);               
+    grid-template-columns: 1fr 1fr; 
+    gap: 100px;                    
+    padding: 100px;
+    grid-template-rows: auto auto auto;
+}
+
+
+/* First column: 3 rows */
+.services1 { grid-column: 1; grid-row: 1; }
+.services2 { grid-column: 1; grid-row: 2; }
+.services3 { grid-column: 1; grid-row: 3; }
+
+/* Second column: only 2 rows */
+.services4 { grid-column: 2; grid-row: 1; }
+.services5 { grid-column: 2; grid-row: 2; }
+/* Dropdown */
+.dropdown {
+    position: relative;
+    margin-top: 10px;
+}
+
+.dropbtn {
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    background: #eee;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Hidden by default */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: white;
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-top: 5px;
+    z-index: 10;
+    border-radius: 6px;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+textarea {
+    width: 300px;
+    height: 150px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+/* breakpoints */
+@media (min-width: 601px) and (max-width: 992px) {
+    .services-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    section {
+        width: 45%;
+    }
+
+    .dropbtn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .services-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    section {
+        width: 100%;
+    }
+
+    .dropbtn {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+}
+
+
+
+
+
